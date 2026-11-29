@@ -1,16 +1,21 @@
-## Hi there 👋
+### 灰太狼 OS
 
-<!--
-**w766709903-ux/w766709903-ux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+一个在浏览器里运行的 macOS 风格网页桌面。
 
-Here are some ideas to get you started:
+![预览](https://htl1116.com/og-image.png)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**功能**
+
+- 九个桌面应用：微信、音乐、X、地图、邮件、Safari、天气、扫雷、文件
+- 可拖拽缩放的窗口、Dock 程序坞、状态栏、控制中心
+- 三套动态壁纸：极光星河、日落紫霞、霓虹深海
+- 在线音乐（搜索、歌词、评论、歌单）
+- 实时天气（24 小时 + 7 天预报）
+- 扫雷小游戏（三级难度）
+- 全站可在后台自行管理
+
+**技术**
+
+原生 JavaScript，无框架无依赖；PHP + JSON 存储；canvas 动态壁纸。
+
+🔗 **在线体验：https://htl1116.com**
